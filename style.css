@@ -1,0 +1,56 @@
+:root {
+  --purple: #8000FF;
+  --ink: #1C1530;
+  --muted: #5B5470;
+  --bg: #F6F2FF;
+  --card: #FFFFFF;
+  --line: #E7DDF8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+header {
+  background: #000;
+  color: #fff;
+  padding: 20px 24px;
+}
+header .wrap { display: flex; align-items: center; gap: 14px; }
+header img { width: 48px; height: 48px; border-radius: 11px; }
+header a { color: #fff; text-decoration: none; font-weight: 700; font-size: 20px; }
+header nav { margin-left: auto; display: flex; gap: 18px; }
+header nav a { font-size: 15px; font-weight: 600; opacity: .85; }
+header nav a:hover { opacity: 1; }
+.wrap { max-width: 760px; margin: 0 auto; }
+main { padding: 36px 24px 64px; }
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
+.updated { color: var(--muted); margin: 0 0 28px; font-size: 15px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 16px 0;
+}
+.big { font-size: 20px; font-weight: 700; color: var(--purple); }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+a { color: var(--purple); }
+code { background: var(--bg); padding: 1px 6px; border-radius: 6px; font-size: 14px; }
+details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 10px 0; }
+summary { font-weight: 700; cursor: pointer; }
+details p, details ol, details ul { margin: 10px 0 2px; }
+.button {
+  display: inline-block; background: var(--purple); color: #fff; text-decoration: none;
+  font-weight: 700; padding: 12px 22px; border-radius: 999px; margin-top: 6px;
+}
+footer { color: var(--muted); font-size: 14px; padding: 0 24px 40px; }
+@media (max-width: 520px) {
+  h1 { font-size: 28px; }
+  header nav { gap: 12px; }
+}
