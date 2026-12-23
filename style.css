@@ -1,6 +1,6 @@
 :root {
-  --purple: #8000FF;
-  --ink: #1C1530;
+  --purple: #7917F3;
+  --ink: #1C1836;
   --muted: #5B5470;
   --bg: #F6F2FF;
   --card: #FFFFFF;
@@ -14,13 +14,14 @@ body {
   background: var(--bg);
 }
 header {
-  background: #000;
-  color: #fff;
+  background: var(--card);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
   padding: 20px 24px;
 }
 header .wrap { display: flex; align-items: center; gap: 14px; }
 header img { width: 48px; height: 48px; border-radius: 11px; }
-header a { color: #fff; text-decoration: none; font-weight: 700; font-size: 20px; }
+header a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 20px; }
 header nav { margin-left: auto; display: flex; gap: 18px; }
 header nav a { font-size: 15px; font-weight: 600; opacity: .85; }
 header nav a:hover { opacity: 1; }
